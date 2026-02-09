@@ -1,0 +1,16 @@
+Grading System
+
+Grade A (90 – 100)
+Outstanding performance!
+
+Grade B (80 – 89)
+Great job! Keep improving.
+
+Grade C (70 – 79)
+Good effort. You can do better.
+
+Grade D (60 – 69)
+Needs more practice.
+
+Grade F (Below 60)
+Performance below expectations.
